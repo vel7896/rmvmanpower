@@ -1,0 +1,224 @@
+/* ===== Form Page Layout ===== */
+.form-page {
+    padding: 6rem 2rem 4rem;
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.login-page {
+    align-items: center;
+}
+
+/* ===== Form Card ===== */
+.form-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 16px;
+    padding: 2.8rem 2.5rem;
+    width: 100%;
+    max-width: 680px;
+    margin-top: 1.5rem;
+    animation: fadeUp 0.6s ease-out;
+}
+
+.login-card {
+    max-width: 520px;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Form Title & Subtitle ===== */
+.form-title {
+    font-family: var(--font-heading);
+    font-size: clamp(1.6rem, 3.5vw, 2rem);
+    font-weight: 800;
+    color: var(--cyan);
+    margin-bottom: 0.35rem;
+    font-style: italic;
+}
+
+.form-subtitle {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+}
+
+/* ===== Form Row (2 columns) ===== */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+}
+
+/* ===== Form Group ===== */
+.form-group {
+    margin-bottom: 1.3rem;
+}
+
+.form-label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 0.5rem;
+}
+
+/* ===== Form Input ===== */
+.form-input {
+    width: 100%;
+    padding: 0.78rem 1rem;
+    background: var(--bg-dark);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    transition: border-color var(--transition), box-shadow var(--transition);
+    outline: none;
+}
+
+.form-input::placeholder {
+    color: #555;
+    font-size: 0.85rem;
+}
+
+.form-input:focus {
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.1);
+}
+
+/* ===== Select ===== */
+.form-select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%2300e5ff' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    padding-right: 2.5rem;
+    cursor: pointer;
+}
+
+.form-select option {
+    background: var(--bg-dark);
+    color: var(--text-primary);
+}
+
+/* ===== Textarea ===== */
+.form-textarea {
+    resize: vertical;
+    min-height: 60px;
+    line-height: 1.6;
+}
+
+/* ===== File Upload ===== */
+.file-upload-area {
+    border: 2px dashed var(--cyan);
+    border-radius: 10px;
+    padding: 1.8rem 1rem;
+    text-align: center;
+    cursor: pointer;
+    position: relative;
+    transition: background var(--transition), border-color var(--transition);
+}
+
+.file-upload-area:hover {
+    background: rgba(0, 229, 255, 0.03);
+    border-color: var(--cyan);
+}
+
+.file-upload-icon {
+    font-size: 2rem;
+    color: var(--cyan);
+    margin-bottom: 0.4rem;
+    opacity: 0.7;
+}
+
+.file-upload-text {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.file-upload-input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* ===== Submit Button ===== */
+.form-submit-btn {
+    display: block;
+    width: 100%;
+    padding: 0.95rem 2rem;
+    margin-top: 1rem;
+    background: var(--cyan);
+    color: #000;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform var(--transition), box-shadow var(--transition);
+    letter-spacing: 0.5px;
+}
+
+.form-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0, 229, 255, 0.3);
+}
+
+.form-submit-btn:active {
+    transform: translateY(0);
+}
+
+/* ===== Footer Text (Login) ===== */
+.form-footer-text {
+    text-align: center;
+    margin-top: 1.4rem;
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+}
+
+.form-link {
+    color: var(--cyan);
+    font-weight: 600;
+    transition: opacity var(--transition);
+}
+
+.form-link:hover {
+    opacity: 0.8;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    .form-card {
+        padding: 2rem 1.4rem;
+        margin-top: 1rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-page {
+        padding: 5rem 1rem 3rem;
+    }
+}

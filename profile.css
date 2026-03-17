@@ -1,0 +1,177 @@
+/* ===== Profile Page ===== */
+.profile-page {
+    padding-top: 56px;
+    min-height: 100vh;
+}
+
+/* ===== Banner ===== */
+.profile-banner {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    max-width: 780px;
+    margin: 2rem auto 0;
+    border-radius: 16px 16px 0 0;
+    overflow: hidden;
+    background: linear-gradient(135deg, #0d4f4f 0%, #0a3a3a 40%, #062b2b 100%);
+}
+
+.profile-banner-gradient {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg,
+            rgba(0, 229, 255, 0.15) 0%,
+            rgba(0, 184, 212, 0.1) 40%,
+            rgba(13, 13, 13, 0.5) 100%);
+}
+
+/* ===== Profile Header ===== */
+.profile-header {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    align-items: flex-end;
+    gap: 1.5rem;
+    margin-top: -50px;
+    position: relative;
+    z-index: 2;
+}
+
+.profile-avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 16px;
+    background: var(--bg-card);
+    border: 4px solid var(--bg-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.avatar-icon {
+    font-size: 3.5rem;
+    color: var(--text-secondary);
+    opacity: 0.5;
+}
+
+.profile-info {
+    padding-bottom: 0.6rem;
+}
+
+.profile-name {
+    font-family: var(--font-heading);
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+    font-weight: 800;
+    color: var(--text-primary);
+    line-height: 1.2;
+}
+
+.profile-email {
+    font-size: 0.88rem;
+    color: var(--cyan);
+    margin-top: 0.2rem;
+}
+
+/* ===== Profile Body ===== */
+.profile-body {
+    max-width: 780px;
+    margin: 2.5rem auto 4rem;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 2rem;
+    align-items: start;
+}
+
+/* ===== Profile Section ===== */
+.profile-section {
+    margin-bottom: 2rem;
+}
+
+.profile-section-title {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.8rem;
+}
+
+.profile-section-title .material-symbols-outlined {
+    color: var(--cyan);
+    font-size: 1.3rem;
+}
+
+.profile-bio {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+/* ===== Account Details Sidebar ===== */
+.account-details-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+.account-details-title {
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1.2rem;
+}
+
+.account-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.55rem 0;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.account-detail-item .material-symbols-outlined {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    opacity: 0.7;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .profile-body {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin-top: -40px;
+        gap: 1rem;
+    }
+
+    .profile-avatar {
+        width: 90px;
+        height: 90px;
+    }
+
+    .profile-info {
+        padding-bottom: 0;
+    }
+
+    .profile-banner {
+        margin: 1rem 1rem 0;
+        height: 160px;
+    }
+
+    .profile-body {
+        padding: 0 1rem;
+    }
+}
